@@ -16,7 +16,7 @@ public class HelloWorld {
 ```
 Hello World 문자열을 출력합니다.
 
-## 공부과정
+## 커리큘럼
 * JAVA(objective oriented programming)
 * Oracle(SQL)
 * JDBC(Java DataBase Connectivity)
