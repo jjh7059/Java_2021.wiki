@@ -21,16 +21,16 @@ Hello World 문자열을 출력합니다.
 * Oracle(SQL)
 * JDBC(Java DataBase Connectivity)
 ​
-개인 프로젝트
+* 개인 프로젝트
 ​
 * CSL(Client Script Language) - HTML & CSS & Javascript
 * Servlet & JSP
 ​
-팀 프로젝트
+* 팀 프로젝트
 ​
 * AJAX(Asynchronous Javascript And XML)
 * MVC(JSP-2)
 * MyBatis
 * Spring
 ​
-파이널 팀 프로젝트
+* 파이널 팀 프로젝트
